@@ -569,14 +569,6 @@ main > section[id]{scroll-margin-top:108px}
 .foot-brand{display:flex;align-items:center;gap:9px;font-size:15.5px;font-weight:700;letter-spacing:-.02em}
 .foot-lines{margin-top:8px;display:grid;gap:3px;font-size:12px;line-height:1.6;color:var(--on-navy-2)}
 .foot-lines .num{font-family:var(--cond);letter-spacing:.04em;font-size:13px;color:var(--on-navy)}
-.foot-admin{
-  flex:none;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:8px;
-  border:1px solid var(--navy-line);color:var(--on-navy);font-size:13px;font-weight:600;
-  transition:background-color .15s ease,border-color .15s ease;
-}
-.foot-admin svg{width:13px;height:13px;color:var(--navy-accent);flex:none}
-@media (hover:hover){ .foot-admin:hover{border-color:var(--gold-3);background:rgba(201,168,118,.1)} }
-@media (max-width:520px){ .foot-admin{flex:1 1 100%;justify-content:center} }
 .foot-note{margin-top:16px;padding-top:13px;border-top:1px solid var(--navy-line);font-size:12px;line-height:1.7;color:var(--on-navy-2);opacity:.9}
 .foot-copy{margin-top:10px;font-size:11.5px;letter-spacing:.02em;color:var(--on-navy-2);opacity:.8}
 
@@ -888,7 +880,7 @@ main > section[id]{scroll-margin-top:108px}
         </div>
         <div class="ask-act">
           <a class="btn btn-navy" href="tel:031-414-8020">전화 상담</a>
-          <a class="btn btn-line" href="prompt:법무부동산 홈페이지에 찾는 매물 조건 상담을 요청해 줘">조건 남기기</a>
+          <a class="btn btn-line" href="tel:031-414-8020">전화로 조건 남기기</a>
         </div>
       </div>
     </div>
@@ -1061,7 +1053,7 @@ main > section[id]{scroll-margin-top:108px}
               <li>토지·공장은 토지대장, 용도지역, 진입도로 현황</li>
             </ul>
             <p>방문 전에 전화 주시면 준비할 서류를 안내해 드리고, 
-              <a href="prompt:법무부동산 홈페이지를 보고 매물 접수 상담을 요청해 줘">매물 접수 상담</a>을 남겨 주셔도 됩니다.</p>
+              <a href="tel:031-414-8020">매물 접수 상담</a>도 전화로 도와드립니다.</p>
           </div>
         </details>
 
@@ -1266,10 +1258,6 @@ main > section[id]{scroll-margin-top:108px}
           <span>대표전화 <span class="num">031-414-8020</span> · 대표 직통 <span class="num">010-3692-8020</span></span>
         </div>
       </div>
-      <a class="foot-admin" href="prompt:법무부동산 홈페이지에 새 매물 추가하거나 수정해 줘">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M13 7l4 4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
-        매물 추가·수정
-      </a>
     </div>
     <p class="foot-note">
       게시된 매물 정보는 2026년 12월 18일 기준이며, 최근 등록 매물은 <span id="latest-reg">2026.12.07</span>입니다. 거래·임대 상황에 따라 예고 없이 변경될 수 있으니 정확한 조건은 전화로 확인해 주세요.
@@ -1780,7 +1768,7 @@ main > section[id]{scroll-margin-top:108px}
 
     h += '<div class="sh-actions">';
     h += '<a class="btn btn-navy" href="tel:031-414-8020">전화 문의<span class="num">031-414-8020</span></a>';
-    h += '<a class="btn btn-line" href="prompt:법무부동산 홈페이지에서 고른 매물 상담을 요청해 줘">이 매물 상담 요청</a>';
+    h += '<a class="btn btn-line" href="sms:010-3692-8020">문자 상담<span class="num">010-3692-8020</span></a>';
     h += '</div>';
     return h;
   }
